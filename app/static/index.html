@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>计算器 - 基础 / 科学 / 程序员</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: #000;
+      color: #fff;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .card {
+      max-width: 420px;
+      width: 100%;
+      background: #1c1c1e;
+      border-radius: 20px;
+      padding: 32px 28px;
+      box-shadow: 0 20px 60px rgba(0,0,0,.45);
+    }
+    h1 { font-size: 28px; font-weight: 600; margin-bottom: 8px; }
+    .sub { color: #8e8e93; font-size: 15px; line-height: 1.6; margin-bottom: 28px; }
+    .features { list-style: none; margin-bottom: 28px; }
+    .features li {
+      padding: 10px 0;
+      border-bottom: 1px solid #2c2c2e;
+      color: #d1d1d6;
+      font-size: 14px;
+    }
+    .features li:last-child { border-bottom: none; }
+    .actions { display: flex; flex-direction: column; gap: 12px; }
+    a.btn {
+      display: block;
+      text-align: center;
+      text-decoration: none;
+      padding: 14px 16px;
+      border-radius: 12px;
+      font-size: 16px;
+      font-weight: 600;
+    }
+    .primary { background: #ff9f0a; color: #000; }
+    .secondary { background: #333; color: #fff; }
+    .note { margin-top: 20px; font-size: 12px; color: #636366; text-align: center; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>计算器</h1>
+    <p class="sub">Python 开发的跨平台计算工具，支持基础运算、科学计算（三角函数/对数/幂）与程序员模式（进制/位运算）。</p>
+    <ul class="features">
+      <li>基础模式：四则运算、百分比、正负号</li>
+      <li>科学模式：sin / cos / tan、log、ln、√、π、e</li>
+      <li>程序员模式：HEX / DEC / OCT / BIN、AND / OR / XOR / 移位</li>
+    </ul>
+    <div class="actions">
+      <a class="btn primary" href="/app/">在线使用（Web 版）</a>
+      <a class="btn secondary" href="/download/calculator.apk">下载 Android APK</a>
+    </div>
+    <p class="note">部署于阿里云 · Python + Flet</p>
+  </div>
+</body>
+</html>
